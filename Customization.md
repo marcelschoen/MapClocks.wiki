@@ -9,7 +9,7 @@ The following two included clocks serve as the best templates, as I will try to 
 
 ## Adding custom clocks
 
-Just copy one of the existing clock directories, like "analog" to "analog_my_clock". If you then reload the configuration, you should instantly see a new clock by the name of `analog_my_clock` listed in the cmapclocks give` command auto-completion. Now you can adapt and adjust that clock to your liking.
+Just copy one of the existing clock directories, like "analog" to "analog_my_clock". If you then reload the configuration, you should instantly see a new clock by the name of `analog_my_clock` listed in the `mapclocks give` command auto-completion. Now you can adapt and adjust that clock to your liking.
 
 ## Clock Structure
 
