@@ -6,4 +6,4 @@ Welcome to the MapClocks wiki!
 * [Commands](Commands)
 * [Customization](Customization)
 * [Ideas](Ideas)
-* [Feedback](Feedback)
+* [Feedback, Feature Requests and Bugs](Feedback)
