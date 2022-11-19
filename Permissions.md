@@ -1,0 +1,1 @@
+Currently, the plugin does NOT require or implement ANY permissions. There are only implicit limitations for some [Commands](commands) to be executable only by the server console or an OP user.
