@@ -1,9 +1,9 @@
 Welcome to the MapClocks wiki!
 
-* Requirements
-* Setup
-* Permissions
-* Commands
-* Customization
-* Ideas
-* Feature Requests / Bugs
+* [Requirements](Requirements)
+* [Setup](Setup)
+* [Permissions](Permissions)
+* [Commands](Commands)
+* [Customization](Customization)
+* [Ideas](Ideas)
+* [Feedback](Feedback)
