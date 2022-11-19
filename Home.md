@@ -7,3 +7,4 @@ Welcome to the MapClocks wiki!
 * [Customization](Customization)
 * [Ideas](Ideas)
 * [Feedback, Feature Requests and Bugs](Feedback)
+* [Implementation](Implementation details)
